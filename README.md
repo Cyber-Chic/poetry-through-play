@@ -43,7 +43,7 @@ Following the opening act, each poem corresponds to a physical **Special Edition
 
 ### 🛡️ Intellectual Property & Protocol
 
-This repository houses an independent literary, musical, and fine-art publication. All original poetry, audio compositions, Contemporary Special Editions, and visual concepts remain the intellectual property of **The Moore Signal Archive LLC** (`CC BY-NC 4.0`).
+This repository houses an independent literary, ambient audio, and fine-art publication. All original poetry, ambient sound loops, Contemporary Special Editions, and visual concepts remain the intellectual property of **The Moore Signal Archive LLC**.
 
 > *"I want to live as though I traveled back in time... To this very moment."*
 
@@ -56,4 +56,5 @@ Communications: **themoorearchive@proton.me**
 <small>© 2026 The Moore Signal Archive LLC. All Rights Reserved.</small>
 
 </div>
+
 
